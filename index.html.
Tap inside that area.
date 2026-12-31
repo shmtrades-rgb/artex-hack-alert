@@ -1,1 +1,61 @@
-index.html.
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artex Hack Alert</title>
+<style>
+body {
+  background:#090909;
+  color:white;
+  font-family:Arial,sans-serif;
+  text-align:center;
+  padding:20px;
+}
+h1 {color:#ff2020;font-size:32px;}
+.shield {font-size:75px;margin:25px;}
+.panel {
+  background:#191919;
+  border:1px solid #a71919;
+  border-radius:15px;
+  padding:20px;
+  margin:18px auto;
+  max-width:420px;
+}
+button {
+  background:#d71920;
+  color:white;
+  border:0;
+  border-radius:10px;
+  padding:16px 25px;
+  font-size:18px;
+  font-weight:bold;
+  width:100%;
+}
+small {color:#aaa;}
+#result {color:#ff5555;margin-top:20px;}
+</style>
+</head>
+<body>
+<h1>ARTEX HACK ALERT</h1>
+<div class="shield">🛡️</div>
+<div class="panel">
+<h2>Security Dashboard</h2>
+<p id="status">Protection dashboard ready</p>
+<button onclick="scan()">SCAN MY PHONE</button>
+<p id="result"></p>
+</div>
+<div class="panel">
+<h3>Subscription</h3>
+<h2>$4.99 AUD / YEAR</h2>
+<p>Premium security dashboard</p>
+</div>
+<small>Artex Hack Alert © 2026</small>
+<script>
+function scan() {
+ document.getElementById("status").innerText="Demo scan completed";
+ document.getElementById("result").innerText=
+ "Demo only: This app cannot currently detect or remove hackers.";
+}
+</script>
+</body>
+</html>index.html.
