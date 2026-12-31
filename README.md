@@ -1,1 +1,1 @@
-# artex-hack-alert
+# hack-alert
